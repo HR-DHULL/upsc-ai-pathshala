@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>150-Day Prelims 2027 Calendar | UPSC AI Pathshala</title>
+<meta name="description" content="A day-by-day Prelims 2027 calendar you can tick. By UPSC AI Pathshala, Dr Amit IAS Academy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Wix+Madefor+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --p1:#0f4c3a; --p2:#a87400; --p3:#b3261e; --p1s:#dcebe4; --p2s:#f7e8c4; --p3s:#f8dcd8;
+    --desk:#e9e4d6; --page:#fffdf7; --line:#ddd5c1; --ink:#1d2420; --muted:#5f5a4e;
+    --disp:"Wix Madefor Display",Inter,system-ui,sans-serif; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--desk); color:var(--ink); font:400 16px/1.5 Inter,system-ui,sans-serif; padding-bottom:48px; }
+  button { font:inherit; color:inherit; background:none; border:0; cursor:pointer; }
+  :focus-visible { outline:3px solid #1c6dd0; outline-offset:2px; }
+  .wrap { max-width:640px; margin:0 auto; padding:0 14px; }
+
+  header { background:var(--p1); color:#fff; padding:18px 0 74px; }
+  .brand { display:flex; justify-content:space-between; gap:10px; font-size:13px; font-weight:600; color:#cfe3da; }
+  .brand b { color:#fff; }
+  h1 { font:800 clamp(32px,9vw,46px)/1.04 var(--disp); margin:20px 0 8px; text-wrap:balance; }
+  header p { color:#d9e8e1; max-width:46ch; }
+
+  .sheet { background:var(--page); border:1px solid var(--line); border-radius:6px; box-shadow:0 10px 24px -14px rgba(40,30,0,.45); }
+  .top { margin-top:-54px; padding:16px; }
+  .stats { display:flex; justify-content:space-between; gap:8px; }
+  .stats div { flex:1; }
+  .stats strong { display:block; font:800 32px/1 var(--disp); font-variant-numeric:tabular-nums; }
+  .stats span { display:block; font-size:13px; line-height:1.25; margin-top:4px; color:var(--muted); }
+  .strip { display:grid; grid-template-columns:repeat(25,1fr); gap:3px; margin-top:14px; }
+  .strip i { aspect-ratio:1; border-radius:2px; background:var(--s); }
+  .strip i.part { background:linear-gradient(0deg,var(--c) 50%,var(--s) 50%); }
+  .strip i.full { background:var(--c); }
+  .strip i.now { outline:2px solid var(--ink); outline-offset:1px; }
+  .key { display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:12px; font-size:13px; color:var(--muted); }
+  .key b { color:var(--ink); font-weight:600; }
+  .key i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; }
+
+  .c1 { --c:var(--p1); --s:var(--p1s); } .c2 { --c:var(--p2); --s:var(--p2s); } .c3 { --c:var(--p3); --s:var(--p3s); } .c0 { --c:#1d2420; --s:#ece7da; }
+
+  .day { margin-top:16px; overflow:hidden; }
+  .dayhead { display:flex; align-items:stretch; border-bottom:1px solid var(--line); }
+  .tear { flex:none; width:86px; background:var(--c); color:#fff; text-align:center; padding:10px 6px 12px; }
+  .tear span { display:block; font-size:13px; font-weight:600; }
+  .tear strong { display:block; font:800 42px/1 var(--disp); }
+  .dayhead .txt { padding:12px 14px; min-width:0; flex:1; }
+  .dayhead h2 { font:800 21px/1.2 var(--disp); }
+  .dayhead p { font-size:14px; color:var(--muted); }
+  .nav { display:flex; }
+  .nav button { width:44px; font-size:24px; color:var(--muted); border-left:1px solid var(--line); }
+  .nav button:disabled { opacity:.3; cursor:default; }
+  li { list-style:none; border-bottom:1px solid #eee7d7; }
+  li:last-child { border-bottom:0; }
+  li label { display:flex; gap:12px; padding:13px 16px; cursor:pointer; }
+  li input { appearance:none; flex:none; width:26px; height:26px; border:2px solid var(--c); border-radius:5px; display:grid; place-items:center; cursor:pointer; background:#fff; }
+  li input:checked { background:var(--c); }
+  li input:checked::after { content:""; width:7px; height:13px; border:solid #fff; border-width:0 3px 3px 0; transform:rotate(45deg) translate(-1px,-2px); }
+  li b { display:block; font-weight:600; line-height:1.35; }
+  li small { display:block; font-size:14px; color:var(--muted); }
+  li input:checked + span b { text-decoration:line-through; color:var(--muted); }
+  .dayfoot { display:flex; justify-content:space-between; gap:10px; padding:10px 16px; border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
+  .dayfoot button { font-weight:600; color:var(--p1); text-decoration:underline; }
+
+  .month { margin-top:26px; padding:0 12px 14px; position:relative; }
+  .month::before { content:""; display:block; height:14px; margin:0 -12px 12px; border-bottom:1px solid var(--line);
+    background:radial-gradient(circle at 50% 50%,var(--desk) 4px,transparent 4.6px) 0 0/28px 14px; }
+  .month h3 { font:800 24px/1 var(--disp); display:flex; justify-content:space-between; align-items:baseline; margin-bottom:10px; }
+  .month h3 span { font:600 14px Inter; color:var(--muted); }
+  .grid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
+  .grid em { font-style:normal; font-size:12px; font-weight:600; text-align:center; color:var(--muted); }
+  .cell { aspect-ratio:1/1.08; border-radius:5px; background:var(--s); position:relative; overflow:hidden; font-weight:600; font-size:15px; font-variant-numeric:tabular-nums; }
+  .cell .fill { position:absolute; left:0; right:0; bottom:0; height:0; background:var(--c); opacity:.32; transition:height .25s; }
+  .cell .n { position:relative; }
+  .cell.full { background:var(--c); color:#fff; }
+  .cell.full .fill { display:none; }
+  .cell.full::after { content:""; position:absolute; right:6px; bottom:7px; width:5px; height:9px; border:solid #fff; border-width:0 2px 2px 0; transform:rotate(45deg); }
+  .cell.now { box-shadow:inset 0 0 0 3px var(--ink); }
+  .cell.sel { outline:3px solid #1c6dd0; outline-offset:1px; }
+  .cell.off { background:none; color:#a79f8c; font-weight:400; display:grid; place-items:center; }
+  .cell .dot { position:absolute; top:5px; right:5px; width:7px; height:7px; border-radius:50%; background:var(--p3); }
+
+  .warn { display:none; margin-top:14px; padding:12px 14px; background:#fff3cd; border:1px solid #d9b64a; border-radius:6px; font-size:14px; }
+  .acts { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
+  .btn { flex:1 1 200px; text-align:center; padding:14px; border-radius:6px; font-weight:700; text-decoration:none; border:2px solid var(--p1); color:var(--p1); background:var(--page); }
+  .btn.solid { background:var(--p1); color:#fff; }
+  footer { margin-top:22px; font-size:13px; color:var(--muted); }
+  footer p+p { margin-top:6px; }
+  footer a { color:var(--p1); }
+  @media (prefers-reduced-motion:reduce) { * { transition:none!important; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><b>UPSC AI Pathshala</b><span>by Dr Amit IAS Academy</span></div>
+  <h1>150 days to Prelims 2027</h1>
+  <p>Open today's page, do the work, tick it. Every day you finish turns solid on the calendar.</p>
+</div></header>
+
+<main class="wrap">
+  <div class="sheet top">
+    <div class="stats">
+      <div><strong id="left">-</strong><span>days to Prelims</span></div>
+      <div><strong id="ddone">0</strong><span>days finished</span></div>
+      <div><strong id="streak">0</strong><span>day streak</span></div>
+      <div><strong id="pct">0%</strong><span>tasks ticked</span></div>
+    </div>
+    <div class="strip" id="strip" aria-hidden="true"></div>
+    <div class="key">
+      <span><i style="background:var(--p1)"></i><b>70 days</b> foundation</span>
+      <span><i style="background:var(--p2)"></i><b>50 days</b> revise + test</span>
+      <span><i style="background:var(--p3)"></i><b>30 days</b> mocks</span>
+    </div>
+  </div>
+  <div class="warn" id="warn">This browser is not letting the page save your ticks. Open it in Chrome or Safari (not in private mode) to keep your progress.</div>
+
+  <section class="sheet day" id="day" aria-live="polite"></section>
+  <div id="months"></div>
+
+  <div class="acts">
+    <a class="btn solid" href="https://www.instagram.com/upsc.ai.pathshala/" target="_blank" rel="noopener">Follow @upsc.ai.pathshala</a>
+    <button class="btn" id="reset" type="button">Clear all my ticks</button>
+  </div>
+  <footer>
+    <p>Prelims (23 May 2027) and notification (13 Jan 2027) dates are from the UPSC calendar and can change: check upsc.gov.in. The 70 + 50 + 30 split is our study advice, not a UPSC rule.</p>
+    <p>Started late? Begin from today's page and use Sundays to cover what you missed.</p>
+    <p>UPSC AI Pathshala by <a href="https://dramitiasacademy.com" target="_blank" rel="noopener">Dr Amit IAS Academy</a></p>
+  </footer>
+</main>
+
+<script>
+const KEY="pathshala-prelims-150-v1", DAY=864e5;
+const D=(y,m,d)=>Date.UTC(y,m-1,d), START=D(2026,12,24), P2=D(2027,3,4), P3=D(2027,4,23), EXAM=D(2027,5,23);
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], WD=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const LONG=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const $=i=>document.getElementById(i), iso=t=>new Date(t).toISOString().slice(0,10);
+const SUBJ=[["Polity",15,"NCERT, then Laxmikanth"],["History",17,"NCERT, then Spectrum for modern India"],["Geography",14,"NCERT, then G.C. Leong with an atlas"],["Economy",14,"NCERT, then Ramesh Singh"],["Environment",10,"NCERT Biology ecology chapters, then one standard book"]];
+const REV=["Polity","History","Geography","Economy","Environment"];
+const qd=new URLSearchParams(location.search).get("d");
+const n0=new Date(), TODAY=qd?Date.parse(qd):D(n0.getFullYear(),n0.getMonth()+1,n0.getDate());
+
+function plan(t){
+  const wd=new Date(t).getUTCDay(), sun=wd===0, csat=wd===3||wd===6, T=[]; let ph,title,sub;
+  if(t===EXAM) return {ph:0,title:"Prelims day",sub:"GS Paper I and CSAT",tasks:[["Carry the admit card and photo ID","Read the admit card rules the night before."],["Attempt with a calm first round","Sure questions first. A wrong answer costs one-third of the marks."],["Give CSAT full effort","You need at least 33%, or you cannot qualify for Mains."]]};
+  if(t<P2){ ph=1; let k=(t-START)/DAY,s=0; while(k>=SUBJ[s][1]) k-=SUBJ[s++][1];
+    const [n,len,src]=SUBJ[s]; title=n; sub="Foundation, "+n+" day "+(k+1)+" of "+len;
+    if(sun){ title="Revise the week"; T.push(["Revise this week's "+n+" notes","No new topic on Sunday."],["Solve again the PYQs you got wrong","Write why each answer was wrong."]); }
+    else T.push(["Read "+n,src+"."],["Solve PYQs of today's topic","Same day, before you close the book."]);
+    T.push(["Newspaper: 30-40 minutes","Short notes only."]);
+  } else if(t<P3){ ph=2; const k=(t-P2)/DAY, n=REV[Math.floor(k/10)]; title="Revise "+n; sub="Second reading, "+n+" day "+(k%10+1)+" of 10";
+    if(sun){ title="Sectional test"; T.push(["Take one sectional test: "+n,"Timed, no phone."],["Check every wrong answer","Note the topic, not only the answer."]); }
+    else T.push(["Second reading: "+n,"Same book, faster."],["Solve mixed PYQs","Include subjects you finished earlier."]);
+    T.push(["Current affairs","Today's news + one old month."]);
+  } else { ph=3; const k=(t-P3)/DAY; 
+    if(k>=28){ title="Light revision"; sub="Last 30 days, day "+(k+1); T.push(["Read only your short notes","No new book, no new test."],["Keep admit card, ID and pens ready","Check the route to your centre."],["Sleep on time",""]); return {ph,title,sub,tasks:T}; }
+    if(k%2===0){ title="Full mock"; T.push(["Full GS mock, 2 hours","100 questions, same time as the real paper."],["Check the mock","List the topics you lost marks in."]); }
+    else { title="Fix weak topics"; T.push(["Revise the topics you lost marks in","From your notes, not a new book."],["Current affairs revision","Two old months a day."]); }
+    sub="Last 30 days, day "+(k+1);
+  }
+  if(csat) T.push(ph===3?["CSAT: one timed paper","Target well above 66 out of 200."]:["CSAT: 1 hour","Comprehension, maths and reasoning."]);
+  if(t===D(2027,1,13)) T.push(["CSE 2027 notification day","Read the notice on upsc.gov.in and start your form early."]);
+  return {ph,title,sub,tasks:T};
+}
+const DAYS=[]; for(let t=START;t<=EXAM;t+=DAY) DAYS.push({t,id:iso(t),...plan(t)});
+const BY=Object.fromEntries(DAYS.map(d=>[d.id,d]));
+
+let S={}, ok=true;
+try{ S=JSON.parse(localStorage.getItem(KEY)||"{}"); localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){ ok=false; }
+if(!ok) $("warn").style.display="block";
+const done=d=>(S[d.id]||[]).filter(Boolean).length, full=d=>done(d)===d.tasks.length;
+let cur=Math.max(0,Math.min(DAYS.length-1,Math.round((TODAY-START)/DAY)));
+
+function drawDay(){
+  const d=DAYS[cur], x=new Date(d.t), el=$("day"); el.className="sheet day c"+d.ph;
+  const tag=d.t===TODAY?"Today. ":d.t===START&&TODAY<START?"Your first day. ":"";
+  el.innerHTML=`<div class="dayhead"><div class="tear"><span>${MON[x.getUTCMonth()]}</span><strong>${x.getUTCDate()}</strong><span>${WD[x.getUTCDay()]}</span></div>
+   <div class="txt"><h2>${d.title}</h2><p>${tag}${d.sub}</p></div>
+   <div class="nav"><button type="button" data-go="-1" aria-label="Previous day" ${cur?"":"disabled"}>&#8249;</button><button type="button" data-go="1" aria-label="Next day" ${cur<DAYS.length-1?"":"disabled"}>&#8250;</button></div></div>
+   <ul>${d.tasks.map((k,i)=>`<li><label><input type="checkbox" data-i="${i}" ${S[d.id]&&S[d.id][i]?"checked":""}><span><b>${k[0]}</b>${k[1]?`<small>${k[1]}</small>`:""}</span></label></li>`).join("")}</ul>
+   <div class="dayfoot"><span id="dc"></span>${d.t!==TODAY&&BY[iso(TODAY)]?'<button type="button" id="gotoday">Go to today</button>':""}</div>`;
+  count();
+}
+function count(){ const d=DAYS[cur]; $("dc").textContent=full(d)?"Day finished":done(d)+" of "+d.tasks.length+" done"; }
+function drawMonths(){
+  $("strip").innerHTML=DAYS.slice(0,150).map(d=>`<i class="c${d.ph}" data-s="${d.id}"></i>`).join("");
+  let h=""; for(const [y,m] of [[2026,12],[2027,1],[2027,2],[2027,3],[2027,4],[2027,5]]){
+    const first=new Date(D(y,m,1)).getUTCDay(), len=new Date(Date.UTC(y,m,0)).getUTCDate();
+    h+=`<section class="sheet month"><h3>${LONG[m-1]} ${y}<span data-m="${y}-${String(m).padStart(2,"0")}"></span></h3><div class="grid">`+WD.map(w=>`<em>${w}</em>`).join("")+"<span></span>".repeat(first);
+    for(let i=1;i<=len;i++){ const d=BY[iso(D(y,m,i))];
+      h+=d?`<button type="button" class="cell c${d.ph}" data-d="${d.id}"><span class="fill"></span><span class="n">${i}</span>${d.id==="2027-01-13"?'<span class="dot"></span>':""}</button>`:`<span class="cell off">${i}</span>`; }
+    h+="</div></section>"; }
+  $("months").innerHTML=h;
+}
+function paint(){
+  let dd=0,tk=0,tot=0; const mon={};
+  DAYS.forEach((d,i)=>{ const n=done(d),f=full(d); tk+=n; tot+=d.tasks.length; if(f) dd++;
+    const c=document.querySelector(`[data-d="${d.id}"]`), s=document.querySelector(`[data-s="${d.id}"]`), m=d.id.slice(0,7);
+    (mon[m]=mon[m]||[0,0])[1]++; if(f) mon[m][0]++;
+    c.classList.toggle("full",f); c.classList.toggle("now",d.t===TODAY); c.classList.toggle("sel",i===cur);
+    c.querySelector(".fill").style.height=(100*n/d.tasks.length)+"%";
+    c.setAttribute("aria-label",`${d.id}, ${d.title}, ${n} of ${d.tasks.length} done`);
+    if(s){ s.classList.toggle("full",f); s.classList.toggle("part",n>0&&!f); s.classList.toggle("now",d.t===TODAY); } });
+  Object.entries(mon).forEach(([m,[a,b]])=>document.querySelector(`[data-m="${m}"]`).textContent=a+" of "+b+" days");
+  let i=Math.round((TODAY-START)/DAY), st=0; if(i>=DAYS.length) i=DAYS.length-1; if(i>=0&&!full(DAYS[i])) i--; while(i>=0&&full(DAYS[i])){ st++; i--; }
+  $("ddone").textContent=dd; $("streak").textContent=st; $("pct").textContent=(tk&&tk<tot/100?1:Math.round(100*tk/tot))+"%";
+  $("left").textContent=Math.max(0,Math.round((EXAM-TODAY)/DAY));
+}
+function go(i,scroll){ cur=i; drawDay(); paint(); if(scroll) $("day").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"}); }
+$("day").addEventListener("change",e=>{ const i=e.target.dataset.i; if(i===undefined) return; const d=DAYS[cur]; const a=d.tasks.map((_,k)=>(S[d.id]||[])[k]?1:0); a[i]=e.target.checked?1:0;
+  if(a.some(Boolean)) S[d.id]=a; else delete S[d.id]; try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){ $("warn").style.display="block"; } count(); paint(); });
+$("day").addEventListener("click",e=>{ const b=e.target.closest("button"); if(!b) return; if(b.dataset.go) go(cur+ +b.dataset.go); else if(b.id==="gotoday") go(DAYS.findIndex(d=>d.t===TODAY)); });
+$("months").addEventListener("click",e=>{ const b=e.target.closest("[data-d]"); if(b) go(DAYS.findIndex(d=>d.id===b.dataset.d),true); });
+let arm=0; $("reset").addEventListener("click",e=>{ if(!arm){ arm=1; e.target.textContent="Tap again to clear everything"; setTimeout(()=>{arm=0; e.target.textContent="Clear all my ticks";},4000); return; } S={}; try{localStorage.removeItem(KEY);}catch(_){} arm=0; e.target.textContent="Clear all my ticks"; go(cur); });
+drawMonths(); go(cur);
+</script>
+</body>
+</html>
