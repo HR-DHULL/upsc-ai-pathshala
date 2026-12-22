@@ -1,1 +1,176 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>6 ChatGPT prompts for UPSC</title><meta http-equiv="refresh" content="0; url=UPSC-ChatGPT-Prompts.pdf"></head><body><a href="UPSC-ChatGPT-Prompts.pdf">Open the PDF</a></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 ChatGPT prompts for UPSC | UPSC AI Pathshala</title>
+<meta name="description" content="6 ready-to-use ChatGPT prompts for UPSC IAS preparation. Try each one in ChatGPT with one tap. By UPSC AI Pathshala, Dr Amit IAS Academy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono&family=Wix+Madefor+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --g:#0f4c3a; --gold:#b8860b; --gt:#e8cf94; --ink:#1a1a1a; --mut:#3d3d3a; --red:#b3261e; --disp:"Wix Madefor Display",Inter,system-ui,sans-serif; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { color:var(--ink); font:400 16px/1.5 Inter,system-ui,sans-serif; background:#fff;
+    background-image:linear-gradient(#dfe9e3 1px,transparent 1px),linear-gradient(90deg,#dfe9e3 1px,transparent 1px); background-size:20px 20px; }
+  .wrap { max-width:680px; margin:0 auto; padding:0 16px 40px 26px; position:relative; }
+  .wrap::before { content:""; position:fixed; top:0; bottom:0; left:max(10px,calc(50% - 330px)); border-left:2px solid #e3b9a0; }
+  .tabs { display:flex; gap:8px; }
+  .tabs span { background:var(--g); color:#fff; font:900 11px Inter; letter-spacing:2.5px; padding:18px 14px 9px; border-radius:0 0 10px 10px; }
+  .tabs span+span { background:var(--gt); color:var(--ink); }
+  .k { font:900 11px Inter; letter-spacing:3px; color:var(--gold); margin-top:24px; }
+  h1 { font:800 clamp(34px,9vw,46px)/1.04 var(--disp); letter-spacing:-1px; margin-top:6px; }
+  .mk { background:linear-gradient(transparent 55%,var(--gt) 55%); padding:0 4px; }
+  .sub { font:800 15px/1.5 Inter; color:var(--mut); margin-top:10px; }
+  .warn { background:#f9dcd7; padding:14px 16px; margin:22px 4px 0; transform:rotate(-1deg); box-shadow:0 6px 14px rgba(0,0,0,.15); }
+  .warn b { display:block; font:800 20px var(--disp); color:var(--red); }
+  .warn p { font:800 13.5px/1.45 Inter; margin-top:4px; }
+  h2 { font:800 21px var(--disp); display:flex; gap:10px; align-items:center; margin:30px 0 12px; }
+  h2 i { font-style:normal; width:30px; height:30px; border-radius:7px; background:var(--g); color:#fff; font:900 13px/30px Inter; text-align:center; flex:none; }
+  h2 { flex-wrap:wrap; row-gap:2px; }
+  h2 span { flex-basis:100%; padding-left:40px; font:12px "JetBrains Mono",monospace; color:var(--mut); font-weight:400; }
+  .topic { background:#f6e7bd; padding:14px 16px; box-shadow:0 6px 14px rgba(0,0,0,.12); }
+  .topic label { display:block; font:800 14px Inter; }
+  .topic input { width:100%; margin-top:8px; font:800 17px Inter; padding:10px 12px; border:2px solid var(--ink); border-radius:6px; background:#fff; }
+  .topic small { display:block; font:12.5px/1.4 "JetBrains Mono",monospace; color:var(--mut); margin-top:8px; }
+  .prog { font:800 14px Inter; color:var(--g); margin:16px 0 0; }
+  .card { background:#fff; border:2px solid var(--ink); border-radius:8px; margin-top:16px; overflow:hidden; }
+  .card.done { border-color:var(--g); }
+  .ch { display:flex; align-items:center; gap:12px; padding:10px 12px; background:#f7f7f5; border-bottom:2px solid var(--ink); }
+  .card.done .ch { background:#dcebe2; border-color:var(--g); }
+  .ch > i { font-style:normal; flex:none; width:36px; height:36px; border-radius:7px; background:var(--g); color:#fff; font:800 19px/36px var(--disp); text-align:center; }
+  .ch div { flex:1; min-width:0; }
+  .ch h3 { font:800 17px/1.2 var(--disp); }
+  .ch small { display:block; font:12px/1.35 "JetBrains Mono",monospace; color:var(--mut); margin-top:2px; }
+  .tk input { position:absolute; opacity:0; width:1px; height:1px; }
+  .tk span { display:block; width:30px; height:30px; border:2.5px solid var(--g); border-radius:6px; background:#fff; cursor:pointer; position:relative; }
+  .tk input:checked + span { background:var(--g); }
+  .tk input:checked + span::after { content:""; position:absolute; left:9px; top:3px; width:7px; height:14px; border:solid #fff; border-width:0 3px 3px 0; transform:rotate(45deg); }
+  .tk input:focus-visible + span { outline:3px solid #1c6dd0; outline-offset:2px; }
+  .pr { font:800 14.5px/1.55 Inter; padding:12px 14px 6px; white-space:pre-wrap; }
+  .fill { background:var(--gt); padding:0 3px; border-radius:3px; font-weight:900; }
+  .tip { font:12.5px/1.45 "JetBrains Mono",monospace; color:var(--g); padding:0 14px 6px; }
+  .acts { display:flex; gap:10px; padding:8px 14px 14px; }
+  .try, .cp { font:900 14px Inter; padding:11px 14px; border-radius:6px; text-decoration:none; cursor:pointer; }
+  .try { flex:1; background:var(--g); color:#fff; text-align:center; }
+  .cp { border:2px solid var(--g); color:var(--g); background:#fff; min-width:92px; }
+  .note { font:12.5px/1.45 "JetBrains Mono",monospace; color:var(--mut); margin-top:10px; }
+  .wk { background:#fff; border:2px solid var(--ink); border-radius:8px; overflow:hidden; }
+  .wr { display:grid; grid-template-columns:38% 1fr; border-bottom:1px dashed #d9d9d5; }
+  .wr:last-child { border:0; }
+  .wr > div { padding:9px 12px; }
+  .when { font:800 14px var(--disp); color:var(--g); }
+  .what { font:800 13.5px/1.45 Inter; }
+  .chip { display:inline-block; background:var(--g); color:#fff; font:900 12px Inter; padding:1px 7px; border-radius:4px; margin-right:6px; }
+  .stks { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:14px; }
+  .stk { padding:12px 14px; box-shadow:0 6px 14px rgba(0,0,0,.12); }
+  .stk b { display:block; font:800 18px var(--disp); color:var(--g); }
+  .stk p { font:800 13.5px/1.4 Inter; margin-top:4px; }
+  .y { background:#f6e7bd; } .gS { background:#dcebe2; }
+  .end { background:var(--gt); border-radius:8px; padding:14px 16px; font:800 14px/1.55 Inter; margin-top:26px; }
+  .end a { color:var(--g); font-weight:900; }
+  footer { font:800 12.5px Inter; color:var(--mut); margin-top:18px; }
+  footer a { color:var(--g); }
+  .toast { position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:var(--ink); color:#fff; font:800 14px Inter; padding:10px 16px; border-radius:8px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast.on { opacity:1; }
+  @media (prefers-reduced-motion:reduce) { * { transition:none!important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tabs"><span>UPSC AI PATHSHALA</span><span>FREE PROMPTS</span></div>
+  <div class="k">FOR UPSC IAS ASPIRANTS</div>
+  <h1>6 ChatGPT prompts<br><span class="mk">for UPSC</span></h1>
+  <p class="sub">Understand, practise and revise faster. The hard work is still yours.</p>
+  <div class="warn"><b>Check every fact</b><p>ChatGPT can give a wrong fact, date or number with full confidence. Match it with your NCERT, your standard book, upsc.gov.in or pib.gov.in before it goes into your notes.</p></div>
+
+  <h2><i>01</i>Today's topic <span>fills every [topic] below</span></h2>
+  <div class="topic"><label for="topic">What are you studying today?</label>
+    <input id="topic" type="text" placeholder="e.g. Fundamental Rights" autocomplete="off" maxlength="120">
+    <small>Other [highlighted] parts: replace them inside ChatGPT before you send.</small></div>
+
+  <h2><i>02</i>The prompts <span>try each one, then tick it</span></h2>
+  <p class="prog" id="prog"></p>
+  
+<article class="card" data-i="0">
+  <div class="ch"><i>1</i><div><h3>Explain it simply</h3><small>use it for: first reading of a new topic</small></div>
+    <label class="tk" title="Tick when you have tried it"><input type="checkbox" data-i="0"><span></span></label></div>
+  <p class="pr" data-i="0"></p>
+  
+  <div class="acts"><a class="try" data-i="0" href="#" target="_blank" rel="noopener">Try in ChatGPT &#8599;</a><button class="cp" type="button" data-i="0">Copy</button></div>
+</article>
+<article class="card" data-i="1">
+  <div class="ch"><i>2</i><div><h3>Test me</h3><small>use it for: right after you finish reading</small></div>
+    <label class="tk" title="Tick when you have tried it"><input type="checkbox" data-i="1"><span></span></label></div>
+  <p class="pr" data-i="1"></p>
+  
+  <div class="acts"><a class="try" data-i="1" href="#" target="_blank" rel="noopener">Try in ChatGPT &#8599;</a><button class="cp" type="button" data-i="1">Copy</button></div>
+</article>
+<article class="card" data-i="2">
+  <div class="ch"><i>3</i><div><h3>Check my answer</h3><small>use it for: Mains answer writing</small></div>
+    <label class="tk" title="Tick when you have tried it"><input type="checkbox" data-i="2"><span></span></label></div>
+  <p class="pr" data-i="2"></p>
+  
+  <div class="acts"><a class="try" data-i="2" href="#" target="_blank" rel="noopener">Try in ChatGPT &#8599;</a><button class="cp" type="button" data-i="2">Copy</button></div>
+</article>
+<article class="card" data-i="3">
+  <div class="ch"><i>4</i><div><h3>Find the PYQ pattern</h3><small>use it for: deciding what to study first</small></div>
+    <label class="tk" title="Tick when you have tried it"><input type="checkbox" data-i="3"><span></span></label></div>
+  <p class="pr" data-i="3"></p>
+  <p class="tip">Get the papers free from upsc.gov.in (Previous Question Papers), then upload the PDFs.</p>
+  <div class="acts"><a class="try" data-i="3" href="#" target="_blank" rel="noopener">Try in ChatGPT &#8599;</a><button class="cp" type="button" data-i="3">Copy</button></div>
+</article>
+<article class="card" data-i="4">
+  <div class="ch"><i>5</i><div><h3>Link the news to the syllabus</h3><small>use it for: current affairs</small></div>
+    <label class="tk" title="Tick when you have tried it"><input type="checkbox" data-i="4"><span></span></label></div>
+  <p class="pr" data-i="4"></p>
+  
+  <div class="acts"><a class="try" data-i="4" href="#" target="_blank" rel="noopener">Try in ChatGPT &#8599;</a><button class="cp" type="button" data-i="4">Copy</button></div>
+</article>
+<article class="card" data-i="5">
+  <div class="ch"><i>6</i><div><h3>Turn notes into a revision sheet</h3><small>use it for: before a test or weekly revision</small></div>
+    <label class="tk" title="Tick when you have tried it"><input type="checkbox" data-i="5"><span></span></label></div>
+  <p class="pr" data-i="5"></p>
+  
+  <div class="acts"><a class="try" data-i="5" href="#" target="_blank" rel="noopener">Try in ChatGPT &#8599;</a><button class="cp" type="button" data-i="5">Copy</button></div>
+</article>
+  <p class="note">"Try in ChatGPT" opens ChatGPT with the prompt already typed in. Check it, then press send. If it opens empty (some phone apps do this), tap Copy and paste it in the chat.</p>
+
+  <h2><i>03</i>When to use which <span>your week with these prompts</span></h2>
+  <div class="wk"><div class="wr"><div class="when">Before a new subject</div><div class="what"><span class="chip">4</span>Find the PYQ pattern, so you know which topics matter most.</div></div><div class="wr"><div class="when">Every new chapter</div><div class="what"><span class="chip">1</span>Explain it simply. Then read the chapter in your NCERT or standard book.</div></div><div class="wr"><div class="when">Right after reading</div><div class="what"><span class="chip">2</span>Test me. Note every question you got wrong.</div></div><div class="wr"><div class="when">Daily newspaper</div><div class="what"><span class="chip">5</span>Link the news to the syllabus. 2 or 3 stories a day are enough.</div></div><div class="wr"><div class="when">2 to 3 times a week</div><div class="what"><span class="chip">3</span>Write one Mains answer yourself first, then: Check my answer.</div></div><div class="wr"><div class="when">Every Sunday</div><div class="what"><span class="chip">6</span>Turn your week&#x27;s notes into one revision sheet.</div></div></div>
+  <div class="stks"><div class="stk y"><b>Read first</b><p>Ask ChatGPT after you read, not instead of reading.</p></div>
+    <div class="stk gS"><b>Your words</b><p>Write notes and answers yourself. Use ChatGPT only to check them.</p></div></div>
+
+  <div class="end">Want it on paper? <a href="https://upsc-ai-pathshala.netlify.app/prompts/UPSC-ChatGPT-Prompts.pdf" target="_blank" rel="noopener">Download the printable PDF</a>.<br>More free UPSC help: the <a href="https://upsc-ai-pathshala.netlify.app/prelims-150/">150-day Prelims 2027 calendar</a> and daily UPSC reels at <a href="https://www.instagram.com/upsc.ai.pathshala/" target="_blank" rel="noopener">@upsc.ai.pathshala</a> on Instagram.</div>
+  <footer><p>Prompts written by UPSC AI Pathshala, by <a href="https://dramitiasacademy.com" target="_blank" rel="noopener">Dr Amit IAS Academy</a>. Your ticks and topic stay only on this phone or computer.</p></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const P=["Explain [topic] for UPSC Prelims in simple language, as if I am reading it for the first time. Use one real example from India. End with the 5 points I must remember for the exam.", "Ask me 10 UPSC Prelims-style MCQs on [topic], one at a time. Wait for my answer each time. Then tell me if I am right and explain why in 2 lines. At the end, list the areas I got wrong.", "Here is a UPSC Mains question and my answer. Question: [paste the question] My answer: [paste your answer] Check it like a strict examiner: what is missing, what is wrong, and how should I structure the introduction, body and conclusion? Be direct, no praise.", "I have uploaded UPSC Prelims question papers from [years]. Make a table of the topics asked: subject, topic, number of questions in each year, and the type of question (fact, concept or current affairs). Then tell me which topics come up most often. Count only from the papers I uploaded, and give the year and question number for each topic so I can check.", "Here is a news story: [paste the news] Which part of the UPSC GS syllabus does it link to? Give me the static background I should know, and 2 questions UPSC could ask on it.", "Turn my notes on [topic] into a one-page revision sheet: key facts, important terms and 3 likely questions. Use only what is in my notes and do not add new facts. My notes: [paste your notes]"];
+const KEY="pathshala-prompts-v1", $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+let S={ticks:[],topic:""};
+try{ S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}")); }catch(e){}
+const save=()=>{ try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){} };
+const text=i=>{ const t=S.topic.trim(); return t?P[i].split("[topic]").join(t):P[i]; };
+const escH=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+function draw(){
+  P.forEach((_,i)=>{
+    const t=text(i);
+    $(`.pr[data-i="${i}"]`).innerHTML=escH(t).replace(/\[([^\]]+)\]/g,'<span class="fill">[$1]</span>');
+    $(`.try[data-i="${i}"]`).href="https://chatgpt.com/?prompt="+encodeURIComponent(t);
+    const on=!!S.ticks[i]; $(`.tk input[data-i="${i}"]`).checked=on; $(`.card[data-i="${i}"]`).classList.toggle("done",on);
+  });
+  const n=S.ticks.filter(Boolean).length; $("#prog").textContent=n===P.length?"All 6 tried. Well done.":n+" of 6 tried";
+}
+let tt; const toast=m=>{ const e=$("#toast"); e.textContent=m; e.classList.add("on"); clearTimeout(tt); tt=setTimeout(()=>e.classList.remove("on"),1800); };
+$("#topic").value=S.topic;
+$("#topic").addEventListener("input",e=>{ S.topic=e.target.value; save(); draw(); });
+all(".tk input").forEach(c=>c.addEventListener("change",e=>{ S.ticks[+e.target.dataset.i]=e.target.checked?1:0; save(); draw(); }));
+all(".cp").forEach(b=>b.addEventListener("click",async e=>{
+  const t=text(+e.target.dataset.i);
+  try{ await navigator.clipboard.writeText(t); }catch(_){ const a=document.createElement("textarea"); a.value=t; document.body.appendChild(a); a.select(); try{document.execCommand("copy");}catch(__){} a.remove(); }
+  toast("Prompt copied. Paste it in ChatGPT.");
+}));
+draw();
+</script>
+</body>
+</html>
